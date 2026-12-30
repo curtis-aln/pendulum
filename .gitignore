@@ -1,0 +1,12 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.mex*
+slprj/
+codegen/
+
+# OS
+.DS_Store
+Thumbs.db
